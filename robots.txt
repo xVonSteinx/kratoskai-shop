@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# Beispielvideos sollen nicht einzeln in Suchmaschinen auftauchen
+Disallow: /beispiele/
+
+Sitemap: https://kratoskai.de/sitemap.xml

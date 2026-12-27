@@ -1,4 +1,5 @@
 // GoatCounter: https://www.goatcounter.com
+// Lokal angepasst (Datensparsamkeit): Bildschirmbreite (s) und Adress-Parameter (q) werden nicht übertragen.
 // This file is released under the ISC license: https://opensource.org/licenses/ISC
 ;(function() {
 	'use strict';
@@ -25,9 +26,7 @@
 			r: (vars.referrer === undefined ? goatcounter.referrer : vars.referrer),
 			t: (vars.title    === undefined ? goatcounter.title    : vars.title),
 			e: !!(vars.event || goatcounter.event),
-			s: window.screen.width,
 			b: is_bot(),
-			q: location.search,
 		}
 
 		var rcb, pcb, tcb  // Save callbacks to apply later.
