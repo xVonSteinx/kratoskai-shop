@@ -812,7 +812,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© <span id="year"></span> Kratoskai · @kratoskai1974 · 🍪 keine Cookies · nur anonyme Besucherzählung</span>
+    <span>© <span id="year"></span> Kratoskai · @kratoskai1974 · 🍪 keine Cookies<span data-stats="on" hidden> · nur anonyme Besucherzählung</span></span>
     <nav>
       <button type="button" data-open="agb">AGB</button>
       <button type="button" data-open="impressum">Impressum</button>
@@ -872,17 +872,18 @@
   <p>NetPD Innovations, Inhaber Paul Dosdall, Anschrift siehe <button type="button" class="linkbtn" data-open="impressum">Impressum</button>. E-Mail: <a href="mailto:support@netpd.de">support@netpd.de</a></p>
 
   <h3>2. Das Wichtigste vorab</h3>
-  <p>Diese Website setzt <b>keine Cookies</b>, nutzt keine Werbe- oder Profil-Tracker und lädt Schriftarten, Bilder, Videos und Skripte vom eigenen Server. Für eine <b>anonyme Besucherstatistik</b> zählen wir Seitenaufrufe cookielos mit GoatCounter (Abschnitt 5). Deshalb gibt es kein Cookie-Banner. Weitere Daten an Dritte fließen nur, wenn du selbst etwas auslöst: bezahlen (Stripe) oder das Bestellformular abschicken (Google Forms).</p>
+  <p>Diese Website setzt <b>keine Cookies</b>, nutzt keine Werbe- oder Profil-Tracker und lädt Schriftarten, Bilder, Videos und Skripte vom eigenen Server. <span data-stats="on" hidden>Für eine <b>anonyme Besucherstatistik</b> zählen wir Seitenaufrufe cookielos mit GoatCounter (Abschnitt 5). </span><span data-stats="off">Eine Besucherstatistik läuft derzeit nicht (Abschnitt 5). </span>Deshalb gibt es kein Cookie-Banner. Weitere Daten an Dritte fließen nur, wenn du selbst etwas auslöst: bezahlen (Stripe) oder das Bestellformular abschicken (Google Forms).</p>
 
   <h3>3. Hosting und Server-Logfiles</h3>
   <p>Die Website wird bei GitHub Pages gehostet (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet der Hoster technisch notwendige Daten – IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser-Kennung –, um die Seite auszuliefern und gegen Angriffe abzusichern. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren, funktionierenden Angebot (Art. 6 Abs. 1 lit. f DSGVO). GitHub ist unter dem EU-US Data Privacy Framework zertifiziert (Angemessenheitsbeschluss, Art. 45 DSGVO).</p>
 
   <h3>4. Cookies und lokale Speicherung</h3>
-  <p>Diese Website setzt keine Cookies. Damit die Bestellung nach der Bezahlung weitergeht, legt sie im lokalen Speicher deines Browsers (localStorage) nur drei Einträge ab: deine Bestellnummer (<code>kr-order</code>), den Zahlungsstatus (<code>kr-paid</code>) und den Zeitpunkt (<code>kr-ts</code>); bei einer Bestellung auf der Silvestergruß-Seite heißen sie <code>kr-x-order</code>, <code>kr-x-paid</code> und <code>kr-x-ts</code>. Diese Einträge verlassen deinen Browser nicht von selbst und sind für den von dir gewünschten Bestellablauf unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG); eine Einwilligung ist dafür nicht nötig. Sie werden gelöscht, sobald du das Bestellformular abschickst, spätestens aber automatisch nach 30 Tagen. Du kannst sie jederzeit über die Browser-Einstellungen („Websitedaten löschen“) entfernen. Schaltest du die Besucherzählung ab (Abschnitt 5), merkt sich dein Browser das in einem weiteren Eintrag (<code>skipgc</code>), bis du sie wieder einschaltest.</p>
+  <p>Diese Website setzt keine Cookies. Damit die Bestellung nach der Bezahlung weitergeht, legt sie im lokalen Speicher deines Browsers (localStorage) nur drei Einträge ab: deine Bestellnummer (<code>kr-order</code>), den Zahlungsstatus (<code>kr-paid</code>) und den Zeitpunkt (<code>kr-ts</code>); bei einer Bestellung auf der Silvestergruß-Seite heißen sie <code>kr-x-order</code>, <code>kr-x-paid</code> und <code>kr-x-ts</code>. Diese Einträge verlassen deinen Browser nicht von selbst und sind für den von dir gewünschten Bestellablauf unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG); eine Einwilligung ist dafür nicht nötig. Sie werden gelöscht, sobald du das Bestellformular abschickst, spätestens aber automatisch nach 30 Tagen. Du kannst sie jederzeit über die Browser-Einstellungen („Websitedaten löschen“) entfernen.<span data-stats="on" hidden> Schaltest du die Besucherzählung ab (Abschnitt 5), merkt sich dein Browser das in einem weiteren Eintrag (<code>skipgc</code>), bis du sie wieder einschaltest.</span></p>
 
   <h3>5. Besucherstatistik (GoatCounter)</h3>
+  <p data-stats="off"><b>Derzeit abgeschaltet:</b> Im Moment zählen wir keine Besuche, laden das Zählskript nicht und senden nichts an GoatCounter. Der folgende Absatz beschreibt, was gilt, sobald die Zählung wieder eingeschaltet ist.</p>
   <p>Um zu sehen, wie oft die Seite aufgerufen wird und über welche Website Besucher kommen, nutzen wir den Statistikdienst GoatCounter (goatcounter.com, Betreiber: Martin Tournoij, Irland; Server bei der Hetzner Online GmbH in Deutschland und Finnland). Bei jedem Aufruf sendet dein Browser an GoatCounter: die aufgerufene Seite und ihren Titel (ohne Bestell- oder Zahlungsdaten und ohne Adress-Parameter), die Domain der verweisenden Website (ohne deren Unterseite) und die Browser-Kennung; dabei wird technisch bedingt deine IP-Adresse übertragen. Bildschirmgröße oder andere Gerätemerkmale lesen wir nicht aus. GoatCounter setzt keine Cookies und legt nichts auf deinem Gerät ab. Nach Angaben von GoatCounter werden IP-Adresse und vollständige Browser-Kennung nicht gespeichert; um Mehrfachaufrufe zu erkennen, wird daraus nur eine Kennung gebildet, die höchstens acht Stunden im Arbeitsspeicher bleibt. Aus der IP-Adresse wird lediglich das Land abgeleitet. Wir sehen nur zusammengefasste Zahlen (Aufrufe, Herkunft, Browser, Land) – keine einzelnen Personen und keine Profile. Zusätzlich zählen wir anonym, wie oft ein Beispielvideo gestartet, zur Kasse gegangen (auch mit einem unserer Rabattcodes), bezahlt und das Bestellformular abgeschickt wird. Rechtsgrundlage ist unser berechtigtes Interesse an einer datensparsamen Reichweitenmessung (Art. 6 Abs. 1 lit. f DSGVO). Du kannst jederzeit widersprechen (Art. 21 DSGVO) – mit dem Knopf unter diesem Absatz oder per E-Mail. Sendet dein Browser „Do Not Track“ oder „Global Privacy Control“, wird gar nicht erst gezählt.</p>
-  <p><button type="button" class="btn small ghost" id="stats-optout" aria-pressed="false">Besucherzählung in diesem Browser abschalten</button>
+  <p data-stats="on" hidden><button type="button" class="btn small ghost" id="stats-optout" aria-pressed="false">Besucherzählung in diesem Browser abschalten</button>
      <span class="hint" id="stats-optout-msg" role="status"></span></p>
 
   <h3>6. Bezahlung über Stripe</h3>
@@ -964,7 +965,10 @@
     // Google-Formular "Video Lieferung" – hierhin werden die Formulardaten geschickt
     formAction: "https://docs.google.com/forms/d/e/1FAIpQLSdvHA9jKSeqNm56oWYFlRvwkZH092U-KRMA-iYhpieJP-JizA/formResponse",
     notesEntry: "entry.1801969503",                    // Feld "Besondere Hinweise" (bekommt Bestellnr. + Bezahlart vorangestellt)
-    contactMail: "support@netpd.de"                    // Kontakt: öffnet das Mailprogramm des Besuchers (kein Drittanbieter)
+    contactMail: "support@netpd.de",                   // Kontakt: öffnet das Mailprogramm des Besuchers (kein Drittanbieter)
+    // Besucherstatistik (GoatCounter). Abgeschaltet, weil es die Seite kratoskai.goatcounter.com noch nicht gibt.
+    // Erst wieder auf true stellen, wenn sie angelegt ist – die Hinweise im Datenschutztext schalten automatisch mit um.
+    stats: false
   };
   // Tipp: Beim Zahlungsanbieter als Weiterleitung nach erfolgreicher Zahlung
   // diese Seite mit ?bezahlt=1 eintragen – dann ist das Formular sofort offen.
@@ -974,6 +978,7 @@
 
   // Anonymous event counting (GoatCounter, see Datenschutz section 5)
   function track(name) {
+    if (!CONFIG.stats) return;
     const go = () => { try { window.goatcounter.count({ path: name, title: name, event: true }); } catch (e) {} };
     if (window.goatcounter && window.goatcounter.count) go(); else window.addEventListener("load", go);
   }
@@ -1039,6 +1044,8 @@
   }
   optout.addEventListener("click", () => { store("skipgc", store("skipgc") === "t" ? null : "t"); showOptout(); });
   showOptout();
+  // Hinweise zur Besucherstatistik passend zum Schalter CONFIG.stats ein- oder ausblenden
+  document.querySelectorAll("[data-stats]").forEach(el => { el.hidden = (el.dataset.stats === "on") !== CONFIG.stats; });
 
   // Contact form -> opens the visitor's own mail app (no third-party form service)
   const contactForm = document.getElementById("contactform");
@@ -1333,7 +1340,7 @@
     }
   });
 </script>
-<!-- Besucherstatistik: GoatCounter (cookielos, Skript liegt lokal). Konto: https://kratoskai.goatcounter.com -->
+<!-- Besucherstatistik: GoatCounter (cookielos, Skript liegt lokal). Konto: https://kratoskai.goatcounter.com – derzeit aus, siehe CONFIG.stats -->
 <script>
   window.goatcounter = {
     path: function () { return location.pathname || "/"; },
@@ -1342,9 +1349,10 @@
   };
 </script>
 <script>
-  // Nicht zählen, wenn der Browser "Do Not Track" bzw. GPC sendet oder die Zählung hier abgeschaltet wurde
+  // Nicht zählen, wenn die Statistik insgesamt aus ist (CONFIG.stats), der Browser "Do Not Track" bzw. GPC sendet
+  // oder die Zählung in diesem Browser abgeschaltet wurde
   let statsOff = false; try { statsOff = localStorage.getItem("skipgc") === "t"; } catch (e) {}
-  if (!statsOff && navigator.doNotTrack !== "1" && window.doNotTrack !== "1" && !navigator.globalPrivacyControl) {
+  if (typeof CONFIG !== "undefined" && CONFIG.stats && !statsOff && navigator.doNotTrack !== "1" && window.doNotTrack !== "1" && !navigator.globalPrivacyControl) {
     const gc = document.createElement("script");
     gc.async = true; gc.src = "stats.js";
     gc.dataset.goatcounter = "https://kratoskai.goatcounter.com/count";
